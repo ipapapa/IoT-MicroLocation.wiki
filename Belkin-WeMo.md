@@ -1,4 +1,4 @@
-# Configuring the Belkin WeMo smart switch for IoT
+# Configuring the Belkin WeMo Smart Switch for IoT
   
 The Belkin WeMo switch is a very affordable and convenient way to have an IoT end-to-end solution. The switch communicates over Wi-Fi using SOAP and UPnP by sending HTTP traffic. The scripts sends SOAP commands to the switch that allow it to turn on and off.
   
