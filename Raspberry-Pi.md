@@ -4,7 +4,7 @@ The IoT end-to-end solution provided uses the Raspberry Pi's ability to interact
 ## Requirements for Raspbian
 * 4GB SD Card
 * PC or Mac 
-*[Raspbian Image](https://www.raspberrypi.org/downloads/) - Not to be confused with NOOBS
+* [Raspbian Image](https://www.raspberrypi.org/downloads/) - Not to be confused with NOOBS
 
 ### Installation for MAC
 * Use the [Raspberry Pi SD Card Builder](http://alltheware.wordpress.com/2012/12/11/easiest-way-sd-card-setup/) SD card builder and follow the prompts.
