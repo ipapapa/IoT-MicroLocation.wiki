@@ -26,4 +26,4 @@ sudo ldconfig`
   
 ## Using the Raspberry Pi script
 * Copy the tv.sh script to the raspberry pi and use `chmod a+x` to set to execute permissions.
-* To run the script simply execute as follows `./tv.sh (on/off/input)`
+* To run the script simply execute as follows `./tv.sh (on/off/input)`. Your mileage way very due to varying HDMI-CEC support between different manufacturers.
