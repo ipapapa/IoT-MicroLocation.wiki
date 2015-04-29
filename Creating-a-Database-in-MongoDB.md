@@ -18,7 +18,10 @@ If you have Homebrew on your Mac
     `mkdir -p /data/db`
 * Run mongodb with `mongod`
 
-### Set up and test run Mongo DB
+### Create a database
+* Start a database with a name using the `use DATABASE_NAME` syntax. In our case `use iot_db`
+* You will be brought to a database. To confirm, `show dbs`. iot_db should print
+* 
 
 
 ### Download MongoDB Java Driver
