@@ -21,3 +21,4 @@ functionality is associated with the specific UUID. It can be
 a coupon, an event notification or any other contextual aware
 entity.
 
+![](![figure1](https://cloud.githubusercontent.com/assets/9825962/7402032/ac4911f6-ee96-11e4-8514-7f5997fbb251.png))
