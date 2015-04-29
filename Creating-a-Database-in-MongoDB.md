@@ -16,6 +16,7 @@ If you have Homebrew on your Mac
    `brew install mongodb`
 * Create the data directory
     `mkdir -p /data/db`
+* Run mongodb with `mongod`
 
 ### Set up and test run Mongo DB
 
