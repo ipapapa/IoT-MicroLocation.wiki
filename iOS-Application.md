@@ -10,9 +10,9 @@ The number of beacons can be changed by going to the CDSiBeaconPFViewController.
 `#define LANDMARK1X 0.20  // the x-coordinate of the beacon 1 in the space`
 `#define LANDMARK1Y 0.245 // the y-cordinate of the beacon 1 in the space` 
 
-Also, we need to add the following code in the method - (void)viewWillAppear:(BOOL)animated
+Also, we need to add the following code in the method `- (void)viewWillAppear:(BOOL)animated`
     
-  [CDSBeaconLandmark landmarkWithIdent:[CDSBeaconLandmark identFromMajor:LANDMARKSMAJOR minor:LANDMARK1MINOR]
-                                                              x:LANDMARK1X
-                                                              y:LANDMARK1Y
-                                                          color:LANDMARK1COLOR]
+`  [CDSBeaconLandmark landmarkWithIdent:[CDSBeaconLandmark identFromMajor:LANDMARKSMAJOR minor:LANDMARK1MINOR]`
+                                                              `x:LANDMARK1X`
+                                                              `y:LANDMARK1Y`
+                                                          `color:LANDMARK1COLOR]`
