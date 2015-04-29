@@ -20,3 +20,4 @@ contacts either the server or cloud to find out what type of
 functionality is associated with the specific UUID. It can be
 a coupon, an event notification or any other contextual aware
 entity.
+
