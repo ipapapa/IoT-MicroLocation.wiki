@@ -9,15 +9,20 @@ The following tools/code was used to get started/aid in debugging with a Java Dr
 # Setting it up (With Mac Operating System)
 ## Download MongoDB and Eclipse
 ### Download MongoDB (with Homebrew) 
-1. Download or Update Homebrew (Paste this at a Terminal prompt.)
+*Download or Update Homebrew (Paste this at a Terminal prompt.)
 If you have not downloaded Homebrew:
-    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+    `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 If you have Homebrew on your Mac
-    brew update
-Install the MongoDB Binaries
-    brew install mongodb
-## Download MongoDB Java Driver
+    `brew update`
+*Install the MongoDB Binaries
+   `brew install mongodb`
+*Create the data directory
+    `mkdir -p /data/db`
+
 ## Set up and test run Mongo DB
+
+
+## Download MongoDB Java Driver
 ## Write the Java application that will display/ retrieve a record, insert JSON database data
 
 These were the initial steps that were taken prior to a recent adjustment that found that due to our preference, many elements of MySQL were preferred because it handles complex transactions (multi-row) , auditing. Code differences are included here <http://docs.mongodb.org/manual/reference/sql-comparison/>  We are also finding, however, that the possibility of using both MongoDB and MySQL a higher degree of functionality and personalization can be used as a result of the integration. 
