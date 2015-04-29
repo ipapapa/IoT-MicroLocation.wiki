@@ -1,4 +1,16 @@
-The IoT end-to-end solution provided uses the Raspberry Pi's ability to interact with HDMI via a technology called HDMI-CEC. This solution is often used for media devices such as HTPCs or smart devices such as LG's bluray players. Some manufacturers call it "Simple-link". Any Raspberry Pi has support for the technology as long as the proper packages are installed in the OS. In this example, the OS is Raspbian.  
+log in to the AWS account using the link
+click the ec2 tab
+launch instance (we named oitpurdue)
+choose an ami
+launch 
+create 
+oitpurdue
+
+sh into the .pem file (that needs to be changed from a .txt to a .pem file)
+response: 
+(yes) 
+chmod 600 iotpurdue.pem
+
 
 ## Tools
 * An AWS Account
