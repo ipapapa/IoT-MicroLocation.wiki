@@ -1,4 +1,4 @@
-MongoDB is a document database that provides high performance, high availability, and easy scalability. MongoDB stores data in JSON-like documents that can vary in structure. Related information is stored together for fast query access through the MongoDB query language.  our project, it was especially useful because one of the objectives in order to be able to improve the scalability of the project is to use a web service that would be backed up with a JSON database that can listen to the RESTFUL commands from the iOS and Raspberry Pi. 
+MongoDB is a document database that provides high performance, high availability, and easy scalability. MongoDB stores data in JSON-like documents that can vary in structure. Related information is stored together for fast query access through the MongoDB query language.  our project, it was especially useful because one of the objectives in order to be able to improve the scalability of the project is to use a web service that would be backed up with a JSON database that can listen to the RESTFUL commands from the iOS and Raspberry Pi. The set up was with a Mac Operating System.
 
 The following tools/code was used to get started/aid in debugging with a Java Driver
 <http://brew.sh>
@@ -6,17 +6,15 @@ The following tools/code was used to get started/aid in debugging with a Java Dr
 <http://www.mkyong.com/tutorials/java-mongodb-tutorials/>
 <http://stackoverflow.com/questions/19346329/mongodb-refusing-connection-using-java-eclipse>
 
-# Setting it up (With Mac Operating System)
-## Download MongoDB and Eclipse
 ### Download MongoDB (with Homebrew) 
-*Download or Update Homebrew (Paste this at a Terminal prompt.)
+Download or Update Homebrew (Paste this at a Terminal prompt.)
 If you have not downloaded Homebrew:
     `ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 If you have Homebrew on your Mac
     `brew update`
-*Install the MongoDB Binaries
+Install the MongoDB Binaries
    `brew install mongodb`
-*Create the data directory
+Create the data directory
     `mkdir -p /data/db`
 
 ## Set up and test run Mongo DB
