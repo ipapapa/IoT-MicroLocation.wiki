@@ -20,4 +20,8 @@ Also, we need to add the following code in the method `- (void)viewWillAppear:(B
 The number of particle filters can be varied as well by modifying 
 `#define PARTICLECOUNT 2000`
 
-The RSSI value is converted into distance in the method `- (double)metersFromRssi:(NSInteger)rssi` of CDSBeaconLandmark.m using the equation  `double ret = 0.0003351 * exp(0.143220*-rssi);`. This equation can be modified as per the environment conditions.  (Note: This is based on log-normal shadowing model)
+The RSSI value is converted into distance in the method 
+`- (double)metersFromRssi:(NSInteger)rssi`
+ of CDSBeaconLandmark.m using the equation  
+`double ret = 0.0003351 * exp(0.143220*-rssi);`.
+ This equation can be modified as per the environment conditions.  (Note: This is based on log-normal shadowing model)
