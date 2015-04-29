@@ -16,3 +16,5 @@ Also, we need to add the following code in the method `- (void)viewWillAppear:(B
                                                               `x:LANDMARK1X`
                                                               `y:LANDMARK1Y`
                                                           `color:LANDMARK1COLOR]`
+The number of particle filters can be varied as well by modifying 
+`#define PARTICLECOUNT 2000`
