@@ -6,7 +6,7 @@ For a certain brand X, all of its beacons would have the same UUID hence assisti
 
 *  Minor Value: 2 Byte value used for identification of particular beacons. For the brand X above, in store Y, the beacon in a particular section say shoes section will have its own unique minor value. It is also an optional
 field.
-
+### How they work?
 When the iOS or the Android system detects the signal
 from the beacon, Received Signal Strength Indication (RSSI)
 is used to not only determine the proximity to a specific beacon
