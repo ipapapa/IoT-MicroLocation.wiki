@@ -4,6 +4,7 @@ The code for the application is available on the git-hub account.
 # Micro-location
 Micro-location is the process of locating an entity with an accuracy as high as 10cm. We forked the localization application developed by [Andrew Craze](http://blog.andrewcraze.com/2014/03/01/ibeacon-localization-app-v-0-5/). The micro-location implements the particle filtering algorithm to find out the location of the user within a certain space through a number of different beacons. The app can be tuned to accommodate a number of particles, different number of beacons, and noise standard deviation (comes in handy for indoor environments and noisy surroundings). 
 The number of beacons can be changed by going to the CDSiBeaconPFViewController.m and adding/removing the beacons. A new beacon can be added by modifying the following part of the code
+
 #define LANDMARK1COLOR [UIColor greenColor]   // the color of the icon for a particular beacon
 #define LANDMARK1MINOR 1 // the minor value of the beacon
 #define LANDMARK1X 0.20  // the x-coordinate of the beacon 1 in the space
