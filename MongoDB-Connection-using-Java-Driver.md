@@ -6,7 +6,7 @@ The following tools/code was used to get started/aid in debugging with a Java Dr
 <http://stackoverflow.com/questions/19346329/mongodb-refusing-connection-using-java-eclipse>
 
 Setting it up
-* Download MongoDB and MongoDB Java Driver
+* Download MongoDB, MongoDB Java Driver, and Eclipse
 * Set up and test run Mongo DB
 * Write the Java application that will display/ retrieve a record, insert JSON database data
 
