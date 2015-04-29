@@ -10,13 +10,7 @@ During the prediction stage, the prior state probability density function is cal
 During the update state for our application, we got the measurements (RSSI values) from the beacons and updated our pdf using bayes rule. 
 
 ## Useful References
-1) P. M. Djuric, J. H. Kotecha, J. Zhang, Y. Huang, T. Ghirmai, M. F.
-Bugallo, and J. Miguez, “Particle filtering,” Signal Processing Magazine,
-IEEE, vol. 20, no. 5, pp. 19–38, 2003.
-2) V. Savic, A. Athalye, M. Bolic, and P. M. Djuric, “Particle filtering
-for indoor rfid tag tracking,” in Statistical Signal Processing Workshop
-(SSP), 2011 IEEE, pp. 193–196, IEEE, 2011.
-3) K.-C. Lee, A. Oka, E. Pollakis, and L. Lampe, “A comparison between
-unscented kalman filtering and particle filtering for rssi-based tracking,”
-in Positioning Navigation and Communication (WPNC), 2010 7th Workshop
+1) P. M. Djuric, J. H. Kotecha, J. Zhang, Y. Huang, T. Ghirmai, M. F. Bugallo, and J. Miguez, “Particle filtering,” Signal Processing Magazine, IEEE, vol. 20, no. 5, pp. 19–38, 2003.
+2) V. Savic, A. Athalye, M. Bolic, and P. M. Djuric, “Particle filtering for indoor rfid tag tracking,” in Statistical Signal Processing Workshop (SSP), 2011 IEEE, pp. 193–196, IEEE, 2011.
+3) K.-C. Lee, A. Oka, E. Pollakis, and L. Lampe, “A comparison between unscented kalman filtering and particle filtering for rssi-based tracking,” in Positioning Navigation and Communication (WPNC), 2010 7th Workshop
 on, pp. 157–163, IEEE, 2010.
