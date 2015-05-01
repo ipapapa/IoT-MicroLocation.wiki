@@ -2,7 +2,7 @@
 * An AWS Account
 * Mac/PC
 
-## Installation for Windows
+## AWS Setup
 * Log into you account and from the list of Amazon Web Service select EC2.
 * Time to create an instance to install: click the button Launch Instance.
 * Select the Quick Launch Wizard option and the Amazon Linux AMI 2013.03.01 64 bit instance. Click "Continue"
