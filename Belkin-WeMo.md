@@ -4,4 +4,4 @@ The Belkin WeMo switch is a very affordable and convenient way to have an IoT en
   
 
 ## Setting it up
-The belkin switch needs to be added to the users' local Wi-Fi network through the Belkin iOS or Android app. Once added, the script can be ran by executing `./wemo.sh IP_ADDR (on/off)` or by modifying the script to use a static IP address that is significant in the users network.
+The belkin switch needs to be added to the users' local Wi-Fi network through the Belkin iOS or Android app. The app will detect available wireless networks and the user will be prompted to enter their WPA/WPA2 keys. Remote access will also be turned and the switch will receive an IP address via DHCP. Once added, the script can be ran by executing `./wemo.sh IP_ADDR (on/off)` or by modifying the script to use a static IP address without an IP address parameter that is significant in the users network.
