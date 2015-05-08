@@ -35,13 +35,13 @@ WebContent
  
 		web.xml
 			This xml file is where the outward facing URLs to execute tyour Java controller classes are formed. Each controller or URL has two xml parts a 
-<servlet> and a <servlet-mapping>. 
+servlet and a servlet-mapping. 
 
-Within the <servlet> there are four inner parts, the <description>, <display-name>, <servlet-name>, and <servlet-class>. The first two are for the user, a description and the name to display. 
+Within the servlet there are four inner parts, the description, display-name, servlet-name, and servlet-class. The first two are for the user, a description and the name to display. 
 
-The second two are important as the <servlet-name> is the name of the servlet class, and the <servlet-class> is the full path to the controller, i.e. project_name.controller_package_name.java_class_name.
+The second two are important as the servlet-name is the name of the servlet class, and the servlet-class is the full path to the controller, i.e. project_name.controller_package_name.java_class_name.
 
-Within the <servlet-mapping> there are only two inner parts. The <servlet-name> is repeated as in the above part. The important part is the <url-pattern> part. This is always started with a / and followed by the URL name. A template full path would be domain_name/IP address: 8080/project_name/<url-pattern> or company.com:8080/project/Controller.
+Within the servlet-mapping there are only two inner parts. The servlet-name is repeated as in the above part. The important part is the url-pattern part. This is always started with a / and followed by the URL name. A template full path would be domain_name or IP address: 8080/project_name/url-pattern or company.com:8080/project/Controller.
 
 	beacon_success.jsp (store all .jsp files here)
 		This is a short .jsp page that is used to return beacon uuid, major, minor, name, and usecase values to the caller (in this case the iOS application). First, the contentType is set to application/json and the JSON object class is imported in order to create a JSON object. Finally, the JSON object is created and the attributes listed above are put into the JSONObject.
