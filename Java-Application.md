@@ -27,14 +27,16 @@ First this method creates an empty array of 5 strings that will be returned afte
 ## WebContent (The structure and contents of the WebContent folder)
 
 WebContent
+
 	WEB-INF
+
 		/lib
 			JSON - a library imported to format JSON output in a .jsp file.
 			JSTL - a library to utilize java standard library tags
 			MySQL - a library to connect to and query a mysql database
 		web.xml
 
-web.xml
+### web.xml
 
 This xml file is where the outward facing URLs to execute tyour Java controller classes are formed. Each controller or URL has two xml parts a 
 servlet and a servlet-mapping. 
@@ -45,7 +47,7 @@ The second two are important as the servlet-name is the name of the servlet clas
 
 Within the servlet-mapping there are only two inner parts. The servlet-name is repeated as in the above part. The important part is the url-pattern part. This is always started with a / and followed by the URL name. A template full path would be domain_name or IP address: 8080/project_name/url-pattern or company.com:8080/project/Controller.
 
-beacon_success.jsp (store all .jsp files here)
+### beacon_success.jsp (store all .jsp files here)
 
 This is a short .jsp page that is used to return beacon uuid, major, minor, name, and usecase values to the caller (in this case the iOS application). First, the contentType is set to application/json and the JSON object class is imported in order to create a JSON object. Finally, the JSON object is created and the attributes listed above are put into the JSONObject.
 
