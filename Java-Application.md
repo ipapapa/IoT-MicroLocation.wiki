@@ -26,6 +26,7 @@ First this method creates an empty array of 5 strings that will be returned afte
 
 ## WebContent (The structure and contents of the WebContent folder)
 
+
 WebContent
 
 	WEB-INF
