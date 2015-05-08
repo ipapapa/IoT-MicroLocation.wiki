@@ -25,11 +25,8 @@ The next method is what is of real consequence. The authenticateBeacon class is 
 First this method creates an empty array of 5 strings that will be returned after they are populated. Then the method opens a connection to the database, creates the SQL query as a string, then creates a PreparedStatement object using the connection and the SQL string, and then creates a ResultSet for entries returned from the query. Next the result set is iterated through using a while that checks if there is a next entry in the resultSet. This chunk of code assigns the results to the beacon variables created at the beginning, specifically the uuid, major, minor, name, and usecase variables. Then if the posted uuid, major, and minor values still equal the returned values for those variables, the success boolean is set to true and the response array is filled with the uuid, major, minor, name, and usecase. It is important to note that before the response is returned and the method is finished, the resultSet, PreparedStatement, and Connection all call their close() method. This is important because it is bad to leave these open as they could be compromised. The best method is to close each as soon as it isn’t needed, but it is still acceptable as long as they are all closed before the end of the method. Finally, the response created is returned.
 
 ## WebContent (The structure and contents of the WebContent folder)
-
-
-WebContent
-
-	WEB-INF
+     WebContent
+          WEB-INF
 
 		/lib
 			JSON - a library imported to format JSON output in a .jsp file.
