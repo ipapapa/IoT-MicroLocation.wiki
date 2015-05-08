@@ -27,12 +27,13 @@ First this method creates an empty array of 5 strings that will be returned afte
 ## WebContent (The structure and contents of the WebContent folder)
      WebContent
           WEB-INF
+		       /lib
+		          JSON - a library imported to format JSON output in a .jsp file.
+		          JSTL - a library to utilize java standard library tags
+		          MySQL - a library to connect to and query a mysql database
+		       web.xml
+          .jsp, .html, and other web files
 
-		/lib
-			JSON - a library imported to format JSON output in a .jsp file.
-			JSTL - a library to utilize java standard library tags
-			MySQL - a library to connect to and query a mysql database
-		web.xml
 
 ### web.xml
 
