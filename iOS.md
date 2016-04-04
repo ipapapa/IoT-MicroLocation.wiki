@@ -9,7 +9,8 @@ Programming the application for beacons require the use of CoreLocation and Core
 
 Since we have used cocoapods in the application, you need to install the pods in our application as well. For that you have to open up the terminal, go to the directory where your application project is located (You can use cd (path) to change the directory). Once you get to the specific directory, type pod install. This will install the podfiles required to compile the project. 
 
-<img src="images/appiconscreen.png" alt="alt text" width="" height="400"> <img src="images/splashscreen.PNG" alt="alt text" width="" height="400">
+<img src="https://github.com/ipapapa/IoT-MicroLocation/tree/master/images/appiconscreen.png" alt="alt text" width="" height="400"> 
+<img src="https://github.com/ipapapa/IoT-MicroLocation/tree/master/images/splashscreen.PNG" alt="alt text" width="" height="400">
 
 
 
