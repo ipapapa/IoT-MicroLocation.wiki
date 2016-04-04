@@ -1,3 +1,5 @@
+# iOS Application
+
 The iOS application that was developed utilized the iBeacons (Gimbal and Estimote) beacons for micro-location, geofencing and proximity purposes. There are four different tabs, 3 of which are for the fore-mentioned purposes while the fourth tab just contains the information about our group. 
 Programming the application for beacons require the use of CoreLocation and CoreBluetooth Framework. The CoreLocation framework, in order to reduce the RSSI fluctuation (Beacon RSSI), averages the RSSI. The RSSI value can be used to provide the approximate distance between the user and the beacons. The beacons are mainly intended for proximity based services i.e. the user can be in any of the four regions a) Immediate b) Near c) Far d) Unknown.  
 The code for the application is available on the git-hub account. 
