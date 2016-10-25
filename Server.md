@@ -2,7 +2,11 @@
 
 ## Java Classes
 
-This application is a web server running Apache Tomcat and deploying web accessible Java code. There are two types of Java files within the application, controllers and models and they are stored in Java packages for each type. After that are the web files. These are filed within the application under the /WebContent folder. This folder could include .html, .jsp, or any other kind of web browser file. Another folder of importance within /WebContent is the /WEB-INF folder. This folder contains the web.xml file which is important because it defines the public facing URLs for your java classes. Finally, the last folder of note is the lib folder. This is where packaged .jar files are stored to be used as extensions within java classes and .jsp files. Examples could include a JSON, MySQL, or Java Standard Tag Library, more commonly known as JSTL.
+This application runs inside an Apache Tomcat server. There are two types of Java files within the application, controllers, and models. They are stored in the Java packages for each type.
+
+After that are the web files. These are filed within the application under the `/WebContent` folder. This folder could include `.html`, `.jsp`, or any other kind of web browser file. Another folder of importance within `/WebContent` is the `/WEB-INF` folder. This folder contains the `web.xml` file which is important because it defines the public facing URLs for your java classes. 
+
+Finally, the last folder of note is the `lib` folder. This is where packaged .jar files are stored to be used as extensions within java classes and .jsp files. Examples could include a JSON, MySQL, or Java Standard Tag Library, more commonly known as JSTL.
 
 ### Beacon Controller
 
